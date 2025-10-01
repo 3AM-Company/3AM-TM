@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/3AM-TM/static/css/main.99c37f89.css",
+    "main.js": "/3AM-TM/static/js/main.29032ed5.js",
+    "index.html": "/3AM-TM/index.html",
+    "main.99c37f89.css.map": "/3AM-TM/static/css/main.99c37f89.css.map",
+    "main.29032ed5.js.map": "/3AM-TM/static/js/main.29032ed5.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.99c37f89.css",
+    "static/js/main.29032ed5.js"
+  ]
+}
