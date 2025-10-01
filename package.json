@@ -1,0 +1,40 @@
+{
+  "name": "3am-digital-labs-portfolio",
+  "version": "1.0.0",
+  "description": "3AM Digital Labs Presentation Portfolio - A modern, interactive presentation showcasing our digital transformation services",
+  "homepage": "https://3AM-Company.github.io/3AM-TM",
+  "main": "index.js",
+  "scripts": {
+    "start": "react-scripts start",
+    "build": "react-scripts build",
+    "test": "react-scripts test",
+    "eject": "react-scripts eject",
+    "predeploy": "npm run build",
+    "deploy": "gh-pages -d build"
+  },
+  "dependencies": {
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0",
+    "react-scripts": "5.0.1",
+    "framer-motion": "^10.16.4",
+    "react-icons": "^4.11.0",
+    "react-router-dom": "^6.8.1",
+    "styled-components": "^5.3.9"
+  },
+  "devDependencies": {
+    "gh-pages": "^4.0.0"
+  },
+  "browserslist": {
+    "production": [
+      ">0.2%",
+      "not dead",
+      "not op_mini all"
+    ],
+    "development": [
+      "last 1 chrome version",
+      "last 1 firefox version",
+      "last 1 safari version"
+    ]
+  }
+}
+
